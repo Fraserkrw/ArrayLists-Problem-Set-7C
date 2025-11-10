@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=ProblemSet7B
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=n
+comment2.target=java.util.ArrayList\ sieve(int)
+comment3.params=n
+comment3.target=java.util.ArrayList\ primeSum(int)
+comment4.params=n\ m
+comment4.target=java.util.ArrayList\ add(java.util.ArrayList,\ java.util.ArrayList)
+numComments=5
